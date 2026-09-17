@@ -13,7 +13,7 @@
 </ul>
 </td>
 <td width="40%" align="center" valign="middle">
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjExMjMnPjB2MnRamtVvN2FnewIxZXJhZHJvZXJjNHJvZXJjMyQ9ZylfPFNDN1d1AjBOY3VEXme/LPFNd1AJBoYcVUEXme/giphy.gif" width="100%" />
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="100%" />
 </td>
 </tr>
 </table>
