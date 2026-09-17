@@ -7,6 +7,7 @@
 <h3>🎨 Designer & 💻 Frontend Developer</h3>
 <p>Bridging the gap between <b>design</b> and <b>code</b>. I believe that great code should look as good as it functions. Continuously building, learning, and loving every bit of it!</p>
 <ul>
+  <hr>
 <li>🚀 Currently mastering <b>HTML5, CSS3, and JavaScript (JS)</b>.</li>
 <li>🎨 Creating visual experiences and turning them into interactive websites.</li>
 <li>🎯 Goal: Building user-centric, aesthetic web applications that stand out.</li>
