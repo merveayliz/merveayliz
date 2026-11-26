@@ -1,6 +1,5 @@
 # Hi there! I'm Merve Ayliz 👋
 
-
 <table border="0">
 <tr>
 <td width="60%" valign="top">
