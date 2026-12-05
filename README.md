@@ -18,16 +18,7 @@ const ayliz = {
   languages: ["English", "Deutsch (B1/B2 quest)"],
   rule: "One step forward every day — new knowledge, sharper craft"
 };
-### 📊 Skill & Growth Matrix
 
-| Stack / Skill | Stage | Progress | Focus |
-| :--- | :--- | :--- | :--- |
-| **CSS3** | Intermediate | `███████░░░` **70%** | Layout, visual polish & responsive UI |
-| **JavaScript** | Still Evolving | `██████░░░░` **60%** | Logic, DOM & everyday problem solving |
-| **Tailwind CSS** | Beginner+ | `█████░░░░░` **50%** | Just past basics, moving faster |
-| **React** | Learning Phase | `███░░░░░░░` **30%** | Early stage, building core mental model |
-
----
 
 ### 📈 GitHub Analytics
 
@@ -37,5 +28,11 @@ const ayliz = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=merveayliz&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=merveayliz&theme=tokyonight" width="49%" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=merveayliz&theme=tokyonight" width="49%" alt="Repos Per Language" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=merveayliz&theme=tokyonight" width="49%" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=merveayliz&theme=tokyonight&utcOffset=3" width="49%" alt="Productive Time" />
 </p>
