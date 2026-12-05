@@ -1,35 +1,41 @@
 # Merve Ayliz ✦
 
+### 👨‍💻 About Me
+
 <table border="0">
 <tr>
-<td width="60%" valign="top">
-<h3> Designer &  Frontend Developer</h3>
-<p>Turning raw ideas and bold visuals into sharp, living interfaces. Where <b>aesthetic obsession</b> meets <b>clean code</b>—built, broken, refined, and loved every day.</p>
-<ul>
-  <hr>
-  <li> Crafting fluid UIs with <b>HTML5, CSS3 & JavaScript</b>.</li>
-  <li>Obsessed with visual rhythm, motion, and interfaces that refuse to be boring.</li>
-  <li> Personal Hub: <a href="https://aylizdev.com"><b>aylizdev.com</b></a> — experiments, builds & digital footprint.</li>
-</ul>
-</td>
-<td width="40%" align="center" valign="middle">
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="100%" />
-</td>
-</tr>
-</table>
+<td width="62%" valign="top">
+
+```js
+// Where to put: Top of README.md — VS Code style profile object
+const ayliz = {
+  age: 23,
+  major: "Web Design & Coding",
+  base: "Ankara, TR",
+  website: "[https://aylizdev.com](https://aylizdev.com)",
+  mindset: "Digital transformation + AI-powered self-growth",
+  superpower: "Hunting bugs & turning chaos into working solutions",
+  languages: ["English", "Deutsch (B1/B2 quest)"],
+  rule: "One step forward every day — new knowledge, sharper craft"
+};
+### 📊 Skill & Growth Matrix
+
+| Stack / Skill | Stage | Progress | Focus |
+| :--- | :--- | :--- | :--- |
+| **CSS3** | Intermediate | `███████░░░` **70%** | Layout, visual polish & responsive UI |
+| **JavaScript** | Still Evolving | `██████░░░░` **60%** | Logic, DOM & everyday problem solving |
+| **Tailwind CSS** | Beginner+ | `█████░░░░░` **50%** | Just past basics, moving faster |
+| **React** | Learning Phase | `███░░░░░░░` **30%** | Early stage, building core mental model |
 
 ---
 
-### 🛠️ Stack & Arsenal
-<p>
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" />
+### 📈 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=merveayliz&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=merveayliz&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages" />
 </p>
 
----
-
-### 📡 Signals & Links
-**[Personal Website (`aylizdev.com`)](https://aylizdev.com)** · **[LinkedIn](https://www.linkedin.com/in/ayliz-azakl%C3%B1-74579b318/)** · **[Portfolio Archive](https://merveayliz.github.io/ayliz-dev-/)**
-
-> *"Good design whispers; unforgettable code makes it move."* 🖤✨
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=merveayliz&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak" />
+</p>
