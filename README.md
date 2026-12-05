@@ -17,7 +17,12 @@ const ayliz = {
   languages: ["English", "Deutsch (B1/B2 quest)"],
   dailyRule: "One step forward every day — new knowledge, sharper craft"
 };
-I'm a 23-year-old Web Design & Coding student riding the wave of digital transformation—using AI to learn software, break things, and level up every single day. I genuinely love hunting down problems and solving bugs until everything clicks. Alongside coding, I'm actively sharpening my English and German, because learning something new every day isn't a task for me—it's the whole rush. One new piece of knowledge, one step further.
+I'm a 23-year-old Web Design & Coding student riding the wave of digital transformation—using AI to learn software,
+break things, and level up every single day.
+ I genuinely love hunting down problems and solving bugs until everything clicks.
+ Alongside coding, I'm actively sharpening my English and German,
+because learning something new every day isn't a task for me—it's the whole rush.
+ One new piece of knowledge, one step further.
 
 🌐 My Website: aylizdev.com · 💼 LinkedIn: Merve Ayliz
 
